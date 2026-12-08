@@ -45,3 +45,6 @@ Using google colab, you can run the code by clicking the following link: [![Open
 - [YFinance](https://pypi.org/project/yfinance/)
 - [Pandas](https://pandas.pydata.org/)
 - [Numpy](https://numpy.org/)
+
+## Target Journal
+Journal of Applied Research and Technology (JART) — Instituto de Ciencias Aplicadas y Tecnología (ICAT), Universidad Nacional Autónoma de México (UNAM) (Terindeks Scopus; e-ISSN: 2448-6736).
